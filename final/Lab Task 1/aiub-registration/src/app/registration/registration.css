@@ -1,0 +1,22 @@
+.reg { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; font-family: system-ui, sans-serif; color: #1f2937; }
+.reg-nav { display: flex; gap: 8px; padding: 14px 0; border-bottom: 2px solid #1e3a5f; margin-bottom: 24px; flex-wrap: wrap; }
+.reg-nav a { padding: 8px 14px; border-radius: 6px; color: #1e3a5f; text-decoration: none; font-weight: 600; }
+.reg-nav a:hover { background: #e5edf7; }
+.reg h1 { color: #1e3a5f; margin: 0 0 12px; }
+.reg h2 { color: #1e3a5f; margin: 24px 0 10px; }
+.reg table { width: 100%; border-collapse: collapse; }
+.reg th, .reg td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; }
+.reg th { background: #1e3a5f; color: #fff; }
+.reg-btn { display: inline-block; padding: 7px 14px; border: 0; border-radius: 6px; background: #1e3a5f; color: #fff; font-weight: 600; cursor: pointer; text-decoration: none; }
+.reg-btn.drop { background: #b91c1c; }
+.reg-btn:disabled { background: #9ca3af; cursor: not-allowed; }
+.reg-full { color: #b91c1c; font-weight: 700; }
+.reg-ok { color: #15803d; font-weight: 600; }
+.reg-msg { padding: 12px 14px; border-radius: 6px; margin: 12px 0; font-weight: 600; min-height: 20px; }
+.reg-msg.success { background: #dcfce7; color: #166534; border: 1px solid #16a34a; }
+.reg-msg.error { background: #fee2e2; color: #991b1b; border: 1px solid #dc2626; }
+.reg-panel { border: 1px solid #d1d5db; border-radius: 8px; padding: 14px; background: #f9fafb; }
+.reg-panel li { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid #e5e7eb; }
+.reg-rules li { margin: 6px 0; }
+.reg-card { border: 1px solid #d1d5db; border-radius: 8px; padding: 18px; background: #f9fafb; }
+.reg-card p { margin: 8px 0; }
