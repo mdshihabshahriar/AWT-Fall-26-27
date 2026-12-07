@@ -76,13 +76,13 @@ export default function RegisterPage() {
     const course = courses.find((c) => c.code === code);
     if (!course) return;
 
-    // 1. Duplicate
+    // Duplicate
     if (registered.some((r) => r.code === code)) {
       setMessage({ type: "error", text: `You have already taken ${code}.` });
       return;
     }
 
-    // 2. Prerequisite
+    // Prerequisite
     const missing = course.prereq.find((p) => !student.completed.includes(p));
     if (missing) {
       setMessage({
@@ -92,13 +92,13 @@ export default function RegisterPage() {
       return;
     }
 
-    // 3. Seat limit
+    // Seat limit
     if (course.enrolled >= MAX_SEATS) {
       setMessage({ type: "error", text: `${code} is FULL (${course.enrolled}/${MAX_SEATS}).` });
       return;
     }
 
-    // 4. Credit limit
+    // Credit limit
     if (total + course.credits > MAX_CREDITS) {
       setMessage({
         type: "error",
@@ -107,7 +107,7 @@ export default function RegisterPage() {
       return;
     }
 
-    // Success: immutable updates
+    // Success
     setRegistered([...registered, course]);
     setCourses(courses.map((c) => (c.code === code ? { ...c, enrolled: c.enrolled + 1 } : c)));
     setMessage({ type: "success", text: `${code} registered successfully.` });
